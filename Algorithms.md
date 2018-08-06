@@ -1,4 +1,5 @@
-# Majority Element Using Divide and Conquer
+# Divide and Conquer
+## 1. Majority Element Using Divide and Conquer
 ### Problem Description
 Given a list of n non-negative integers a<sub>0</sub>, a<sub>1</sub>, ..., a<sub>n-1</sub>, return the majority element (element that appears more than n/2 times) or -1 if there doesn't exist such element.
 ### Key to Understand the DnC Method
