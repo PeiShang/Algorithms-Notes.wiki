@@ -10,7 +10,7 @@ Given a list of n non-negative integers a<sub>0</sub>, a<sub>1</sub>, ..., a<sub
 get_majority_element(a, l, r):
     # a is the list, l is the left index, r is the right index
     if only one element in a:
-        return a<sub>0</sub>
+        return a[0]
     # cut the list into two halves
     mid = l + r / 2
     # get majority element of each halve
